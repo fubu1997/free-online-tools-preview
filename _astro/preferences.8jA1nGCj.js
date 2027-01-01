@@ -1,0 +1,1 @@
+function e(e){try{let t=JSON.parse((e===`recent`?sessionStorage:localStorage).getItem(e)||`[]`);if(Array.isArray(t))return[...new Set(t.filter(e=>typeof e==`string`))]}catch{}return[]}function t(t){let n=new Set(e(`favorites`));n.has(t)?n.delete(t):n.add(t);try{return localStorage.setItem(`favorites`,JSON.stringify([...n])),!0}catch{return!1}}export{t as n,e as t};
